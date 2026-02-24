@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* Output */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Language */
+    "target": "ES2020",
+    "module": "CommonJS",
+
+    /* Strictness */
+    "strict": true,
+
+    /* Interop */
+    "esModuleInterop": true,
+
+    /* Node */
+    "types": ["node"],
+
+    /* Quality of life */
+    "skipLibCheck": true,
+    "sourceMap": true
+  }
+}
